@@ -1,0 +1,20 @@
+2026-04-30 05:57:32.653 [main] INFO  com.p2p.service.LoanServiceTest - Memulai test: shouldRejectLoanWhenBorrowerNotVerified
+2026-04-30 05:57:32.687 [main] INFO  com.p2p.service.LoanService - Menerima permintaan pinjaman sebesar: 1000
+2026-04-30 05:57:32.687 [main] ERROR com.p2p.service.LoanService - Validasi gagal: Borrower belum terverifikasi KYC.
+2026-04-30 05:57:32.687 [main] INFO  com.p2p.service.LoanServiceTest - Test berhasil: Exception dilempar sesuai harapan.
+2026-04-30 05:59:58.891 [main] INFO  com.p2p.service.LoanServiceTest - Memulai test: shouldRejectLoanWhenCreditScoreLow
+2026-04-30 05:59:58.938 [main] INFO  com.p2p.service.LoanService - Menerima permintaan pinjaman sebesar: 1000
+2026-04-30 05:59:58.944 [main] WARN  com.p2p.service.LoanService - Credit score (500) rendah. Menolak pinjaman.
+2026-04-30 05:59:58.947 [main] INFO  com.p2p.service.LoanServiceTest - Test berhasil: Pinjaman ditolak untuk score rendah.
+2026-04-30 05:59:58.954 [main] INFO  com.p2p.service.LoanServiceTest - Memulai test: shouldApproveLoanWhenCreditScoreHigh
+2026-04-30 05:59:58.954 [main] INFO  com.p2p.service.LoanService - Menerima permintaan pinjaman sebesar: 1000
+2026-04-30 05:59:58.955 [main] INFO  com.p2p.service.LoanService - Credit score (700) mencukupi. Menyetujui pinjaman.
+2026-04-30 05:59:58.956 [main] INFO  com.p2p.service.LoanServiceTest - Test berhasil: Pinjaman disetujui untuk score tinggi.
+2026-04-30 05:59:58.978 [main] INFO  com.p2p.service.LoanServiceTest - Memulai test: shouldRejectLoanWhenAmountIsZeroOrNegative
+2026-04-30 05:59:58.980 [main] INFO  com.p2p.service.LoanService - Menerima permintaan pinjaman sebesar: 0
+2026-04-30 05:59:58.981 [main] ERROR com.p2p.service.LoanService - Validasi gagal: Jumlah pinjaman (0) harus lebih besar dari nol.
+2026-04-30 05:59:58.982 [main] INFO  com.p2p.service.LoanServiceTest - Test berhasil: Jumlah nol ditolak.
+2026-04-30 05:59:58.987 [main] INFO  com.p2p.service.LoanServiceTest - Memulai test: shouldRejectLoanWhenBorrowerNotVerified
+2026-04-30 05:59:58.988 [main] INFO  com.p2p.service.LoanService - Menerima permintaan pinjaman sebesar: 1000
+2026-04-30 05:59:58.989 [main] ERROR com.p2p.service.LoanService - Validasi gagal: Borrower belum terverifikasi KYC.
+2026-04-30 05:59:58.989 [main] INFO  com.p2p.service.LoanServiceTest - Test berhasil: Exception dilempar sesuai harapan.
